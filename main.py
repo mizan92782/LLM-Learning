@@ -26,6 +26,8 @@ from tokenTracker.router import router_token
 from rag.router import router_rag
 from hybridRag.router import router_hybrid_rag
 
+import utils.transport
+import utils.session
 # --- Create FastAPI app ---
 app = FastAPI(
     title="LLM API",
